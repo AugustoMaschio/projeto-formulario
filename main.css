@@ -1,0 +1,80 @@
+/* Importa uma fonte estilo western */
+@import url('https://fonts.googleapis.com/css2?family=Rye&display=swap');
+
+/* Fundo com imagem de faroeste */
+body {
+    font-family: 'Rye', cursive;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background: url('./Imagens/Fundo.jpg') no-repeat center center/cover;
+    color: #4b2e0d; /* marrom escuro */
+}
+
+/* Caixa do formulário */
+form {
+    background: rgba(255, 248, 220, 0.9); /* cor pergaminho */
+    padding: 25px 35px;
+    border: 4px solid #4b2e0d;
+    border-radius: 10px;
+    box-shadow: 8px 8px 0px #2e1b06;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    min-width: 320px;
+    text-align: center;
+}
+
+/* Títulos */
+h1 {
+    font-size: 2.5rem;
+    text-align: center;
+    color: #8b0000; /* vermelho escuro */
+    text-shadow: 2px 2px #000;
+}
+
+h2 {
+    font-size: 1.3rem;
+    text-align: center;
+    color: #4b2e0d;
+    margin-bottom: 20px;
+}
+
+/* Inputs */
+input[type="number"] {
+    padding: 10px;
+    border: 2px solid #4b2e0d;
+    border-radius: 5px;
+    background: #fff8dc;
+    font-size: 1rem;
+}
+
+/* Botão estilo western */
+button {
+    background: #8b0000;
+    color: #fff;
+    padding: 12px;
+    border: 3px solid #4b2e0d;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #b22222;
+    transform: scale(1.05);
+}
+
+/* Mensagem */
+#mensagem {
+    font-weight: bold;
+    margin-top: 10px;
+    font-size: 20px;
+    text-shadow: 1px 1px #fff;
+    text-align: center;
+}
